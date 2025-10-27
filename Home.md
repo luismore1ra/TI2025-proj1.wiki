@@ -59,3 +59,9 @@ Para criar listas ordenadas basta começar com um numero, seguindo de um ponto f
 4. feijoada
 5. cebolas
 6. hamburgueres
+
+## Realces no texto
+
+- **Negrito** - Para meter texto em negrito dever-se meter dois \*\* de cada lado
+
+- _italico_
