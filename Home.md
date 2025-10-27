@@ -30,7 +30,9 @@ continua
 o
 mesmo.
 
-## Lista não ordenadas
+## Listas
+
+### Listas não Ordenadas
 
 Pode-se usar -, \* ou o + para cirar listas não ordenadas
 
@@ -43,3 +45,17 @@ Pode-se usar -, \* ou o + para cirar listas não ordenadas
   - Sopa
   - Doce da Casa
     - Marmelada
+
+### Listas Ordenada
+
+Para criar listas ordenadas basta começar com um numero, seguindo de um ponto final e um espaço
+
+1. numero 1
+2. numero 2
+3. numero 3
+   1. elemento 3.1
+   2. elemento 3.2
+   <!-- Pode-se usar 1 ou 8 o que for para continaur a ordenar mas no preview vai s ever ordenado ainda que seja qualuse numero -->
+4. feijoada
+5. cebolas
+6. hamburgueres
