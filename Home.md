@@ -29,3 +29,17 @@ paragrafo
 continua
 o
 mesmo.
+
+## Lista não ordenadas
+
+Pode-se usar -, \* ou o + para cirar listas não ordenadas
+
+- Almoço
+  - Bife
+  - Arroz
+  - Batata
+
+* Jantar
+  - Sopa
+  - Doce da Casa
+    - Marmelada
