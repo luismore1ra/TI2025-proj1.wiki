@@ -10,3 +10,8 @@
 
 ###### nivel 6
 
+## Paragrafos
+
+Isto é um documento a exemplificar com ocriar paragrafos em Markdown.
+Isto é outra linha do documento.
+E a terceira linha do mesmo paragrafo.
